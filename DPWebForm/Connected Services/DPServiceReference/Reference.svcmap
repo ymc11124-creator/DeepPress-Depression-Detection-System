@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="bfc8101e-d46e-4caa-b8e6-c7ad69ecc177" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost/DPWcfService/DPService.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="DPService.xsd" MetadataType="Schema" ID="9c281329-d644-4f92-8baf-d1954696485e" SourceId="1" SourceUrl="http://localhost/DPWcfService/DPService.svc?xsd=xsd0" />
+    <MetadataFile FileName="DPService.wsdl" MetadataType="Wsdl" ID="364bfdd8-04ca-4135-a977-6737d902e58a" SourceId="1" SourceUrl="http://localhost/DPWcfService/DPService.svc?wsdl" />
+    <MetadataFile FileName="DPService.disco" MetadataType="Disco" ID="dc129a3f-89e3-4292-8af8-16a634b4b2cb" SourceId="1" SourceUrl="http://localhost/DPWcfService/DPService.svc?disco" />
+    <MetadataFile FileName="DPService1.xsd" MetadataType="Schema" ID="b428884d-4c94-4a99-83cb-437577f5a583" SourceId="1" SourceUrl="http://localhost/DPWcfService/DPService.svc?xsd=xsd2" />
+    <MetadataFile FileName="DPService2.xsd" MetadataType="Schema" ID="26e3616a-8280-4dd6-9c59-5ad747e45827" SourceId="1" SourceUrl="http://localhost/DPWcfService/DPService.svc?xsd=xsd1" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

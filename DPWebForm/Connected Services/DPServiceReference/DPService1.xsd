@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/DPWcfService.Model" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/DPWcfService.Model" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="EEGRecords">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Confidence" type="xs:decimal" />
+      <xs:element minOccurs="0" name="CreatedAt" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="DurationSeconds" type="xs:float" />
+      <xs:element minOccurs="0" name="FilePath" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FrontalAlphaAsymmetry" type="xs:float" />
+      <xs:element minOccurs="0" name="FrontalThetaPower" type="xs:float" />
+      <xs:element minOccurs="0" name="GlobalBetaPower" type="xs:float" />
+      <xs:element minOccurs="0" name="GlobalDeltaPower" type="xs:float" />
+      <xs:element minOccurs="0" name="Highpass" type="xs:int" />
+      <xs:element minOccurs="0" name="Lowpass" type="xs:int" />
+      <xs:element minOccurs="0" name="MDDVotes" type="xs:int" />
+      <xs:element minOccurs="0" name="NChannels" type="xs:int" />
+      <xs:element minOccurs="0" name="PatientPkId" type="xs:int" />
+      <xs:element minOccurs="0" name="Patients" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PkId" type="xs:int" />
+      <xs:element minOccurs="0" name="ProbabilityPercentage" type="xs:int" />
+      <xs:element minOccurs="0" name="RecordingDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Result" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Sfreq" type="xs:float" />
+      <xs:element minOccurs="0" name="SubmittedBy" nillable="true" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalEpochs" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="EEGRecords" nillable="true" type="tns:EEGRecords" />
+  <xs:complexType name="ServiceFault">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="FaultMessage" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ServiceFault" nillable="true" type="tns:ServiceFault" />
+  <xs:complexType name="ArrayOfEEGRecords">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="EEGRecords" nillable="true" type="tns:EEGRecords" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfEEGRecords" nillable="true" type="tns:ArrayOfEEGRecords" />
+  <xs:complexType name="Patients">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Age" type="xs:int" />
+      <xs:element minOccurs="0" name="DateBirth" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="EEGReason" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Gender" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MedicalHistory" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Medications" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PatientName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PhoneNumber" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PkId" type="xs:int" />
+      <xs:element minOccurs="0" name="PreviousEEG" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RecordingCondition" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RecordingDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="SleepDeprived" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UploadedEdfFile" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Patients" nillable="true" type="tns:Patients" />
+  <xs:complexType name="ArrayOfPatients">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Patients" nillable="true" type="tns:Patients" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPatients" nillable="true" type="tns:ArrayOfPatients" />
+  <xs:complexType name="Users">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="PkId" type="xs:int" />
+      <xs:element minOccurs="0" name="UserContact" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserEmail" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserPassword" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserRole" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserRolePkId" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Users" nillable="true" type="tns:Users" />
+  <xs:complexType name="ArrayOfUsers">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Users" nillable="true" type="tns:Users" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfUsers" nillable="true" type="tns:ArrayOfUsers" />
+  <xs:complexType name="ArrayOfUserRoles">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="UserRoles" nillable="true" type="tns:UserRoles" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfUserRoles" nillable="true" type="tns:ArrayOfUserRoles" />
+  <xs:complexType name="UserRoles">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="PkId" type="xs:int" />
+      <xs:element minOccurs="0" name="UserRole" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="UserRoles" nillable="true" type="tns:UserRoles" />
+  <xs:complexType name="ModelMetrics">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Accuracy" type="xs:float" />
+      <xs:element minOccurs="0" name="F1Score" type="xs:float" />
+      <xs:element minOccurs="0" name="Mode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PkId" type="xs:int" />
+      <xs:element minOccurs="0" name="Sensitivity" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ModelMetrics" nillable="true" type="tns:ModelMetrics" />
+  <xs:complexType name="ArrayOfModelMetrics">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ModelMetrics" nillable="true" type="tns:ModelMetrics" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfModelMetrics" nillable="true" type="tns:ArrayOfModelMetrics" />
+</xs:schema>

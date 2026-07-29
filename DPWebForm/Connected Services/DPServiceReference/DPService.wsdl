@@ -1,0 +1,722 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tns="http://tempuri.org/" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" name="DPService" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost/DPWcfService/DPService.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost/DPWcfService/DPService.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/DPWcfService.Model" />
+      <xsd:import schemaLocation="http://localhost/DPWcfService/DPService.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IDPService_EEGRecords_Add_InputMessage">
+    <wsdl:part name="parameters" element="tns:EEGRecords_Add" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_Add_OutputMessage">
+    <wsdl:part name="parameters" element="tns:EEGRecords_AddResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_Add_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q1="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q1:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_Update_InputMessage">
+    <wsdl:part name="parameters" element="tns:EEGRecords_Update" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_Update_OutputMessage">
+    <wsdl:part name="parameters" element="tns:EEGRecords_UpdateResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_Update_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q2="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q2:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_Delete_InputMessage">
+    <wsdl:part name="parameters" element="tns:EEGRecords_Delete" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_Delete_OutputMessage">
+    <wsdl:part name="parameters" element="tns:EEGRecords_DeleteResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_Delete_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q3="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q3:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_GetAll_InputMessage">
+    <wsdl:part name="parameters" element="tns:EEGRecords_GetAll" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_GetAll_OutputMessage">
+    <wsdl:part name="parameters" element="tns:EEGRecords_GetAllResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_GetAll_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q4="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q4:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_GetByParam_InputMessage">
+    <wsdl:part name="parameters" element="tns:EEGRecords_GetByParam" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_GetByParam_OutputMessage">
+    <wsdl:part name="parameters" element="tns:EEGRecords_GetByParamResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_GetByParam_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q5="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q5:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_GetBySubmittedBy_InputMessage">
+    <wsdl:part name="parameters" element="tns:EEGRecords_GetBySubmittedBy" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_GetBySubmittedBy_OutputMessage">
+    <wsdl:part name="parameters" element="tns:EEGRecords_GetBySubmittedByResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_GetBySubmittedBy_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q6="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q6:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_GetById_InputMessage">
+    <wsdl:part name="parameters" element="tns:EEGRecords_GetById" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_GetById_OutputMessage">
+    <wsdl:part name="parameters" element="tns:EEGRecords_GetByIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_EEGRecords_GetById_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q7="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q7:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Patients_Add_InputMessage">
+    <wsdl:part name="parameters" element="tns:Patients_Add" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Patients_Add_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Patients_AddResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Patients_Add_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q8="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q8:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Patients_Update_InputMessage">
+    <wsdl:part name="parameters" element="tns:Patients_Update" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Patients_Update_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Patients_UpdateResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Patients_Update_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q9="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q9:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Patients_Delete_InputMessage">
+    <wsdl:part name="parameters" element="tns:Patients_Delete" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Patients_Delete_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Patients_DeleteResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Patients_Delete_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q10="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q10:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Patients_GetAll_InputMessage">
+    <wsdl:part name="parameters" element="tns:Patients_GetAll" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Patients_GetAll_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Patients_GetAllResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Patients_GetAll_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q11="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q11:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Patients_GetByParam_InputMessage">
+    <wsdl:part name="parameters" element="tns:Patients_GetByParam" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Patients_GetByParam_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Patients_GetByParamResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Patients_GetByParam_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q12="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q12:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Patients_GetById_InputMessage">
+    <wsdl:part name="parameters" element="tns:Patients_GetById" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Patients_GetById_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Patients_GetByIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Patients_GetById_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q13="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q13:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_Add_InputMessage">
+    <wsdl:part name="parameters" element="tns:Users_Add" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_Add_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Users_AddResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_Add_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q14="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q14:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_Update_InputMessage">
+    <wsdl:part name="parameters" element="tns:Users_Update" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_Update_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Users_UpdateResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_Update_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q15="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q15:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_Delete_InputMessage">
+    <wsdl:part name="parameters" element="tns:Users_Delete" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_Delete_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Users_DeleteResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_Delete_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q16="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q16:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_GetAll_InputMessage">
+    <wsdl:part name="parameters" element="tns:Users_GetAll" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_GetAll_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Users_GetAllResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_GetAll_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q17="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q17:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_GetByParam_InputMessage">
+    <wsdl:part name="parameters" element="tns:Users_GetByParam" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_GetByParam_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Users_GetByParamResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_GetByParam_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q18="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q18:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_GetById_InputMessage">
+    <wsdl:part name="parameters" element="tns:Users_GetById" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_GetById_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Users_GetByIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_GetById_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q19="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q19:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_GetByName_InputMessage">
+    <wsdl:part name="parameters" element="tns:Users_GetByName" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_GetByName_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Users_GetByNameResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_GetByName_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q20="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q20:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_GetByEmail_InputMessage">
+    <wsdl:part name="parameters" element="tns:Users_GetByEmail" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_GetByEmail_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Users_GetByEmailResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_Users_GetByEmail_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q21="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q21:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_UserRoles_GetAll_InputMessage">
+    <wsdl:part name="parameters" element="tns:UserRoles_GetAll" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_UserRoles_GetAll_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UserRoles_GetAllResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_UserRoles_GetAll_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q22="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q22:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_UserRoles_GetById_InputMessage">
+    <wsdl:part name="parameters" element="tns:UserRoles_GetById" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_UserRoles_GetById_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UserRoles_GetByIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_UserRoles_GetById_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q23="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q23:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_ModelMetrics_Update_InputMessage">
+    <wsdl:part name="parameters" element="tns:ModelMetrics_Update" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_ModelMetrics_Update_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ModelMetrics_UpdateResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_ModelMetrics_Update_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q24="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q24:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_ModelMetrics_GetAll_InputMessage">
+    <wsdl:part name="parameters" element="tns:ModelMetrics_GetAll" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_ModelMetrics_GetAll_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ModelMetrics_GetAllResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_ModelMetrics_GetAll_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q25="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q25:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_ModelMetrics_GetById_InputMessage">
+    <wsdl:part name="parameters" element="tns:ModelMetrics_GetById" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_ModelMetrics_GetById_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ModelMetrics_GetByIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_ModelMetrics_GetById_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q26="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q26:ServiceFault" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_IsValidEmail_InputMessage">
+    <wsdl:part name="parameters" element="tns:IsValidEmail" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_IsValidEmail_OutputMessage">
+    <wsdl:part name="parameters" element="tns:IsValidEmailResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDPService_IsValidEmail_ServiceFaultFault_FaultMessage">
+    <wsdl:part xmlns:q27="http://schemas.datacontract.org/2004/07/DPWcfService.Model" name="detail" element="q27:ServiceFault" />
+  </wsdl:message>
+  <wsdl:portType name="IDPService">
+    <wsdl:operation name="EEGRecords_Add">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/EEGRecords_Add" message="tns:IDPService_EEGRecords_Add_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/EEGRecords_AddResponse" message="tns:IDPService_EEGRecords_Add_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/EEGRecords_AddServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_EEGRecords_Add_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="EEGRecords_Update">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/EEGRecords_Update" message="tns:IDPService_EEGRecords_Update_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/EEGRecords_UpdateResponse" message="tns:IDPService_EEGRecords_Update_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/EEGRecords_UpdateServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_EEGRecords_Update_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="EEGRecords_Delete">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/EEGRecords_Delete" message="tns:IDPService_EEGRecords_Delete_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/EEGRecords_DeleteResponse" message="tns:IDPService_EEGRecords_Delete_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/EEGRecords_DeleteServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_EEGRecords_Delete_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="EEGRecords_GetAll">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/EEGRecords_GetAll" message="tns:IDPService_EEGRecords_GetAll_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/EEGRecords_GetAllResponse" message="tns:IDPService_EEGRecords_GetAll_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/EEGRecords_GetAllServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_EEGRecords_GetAll_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="EEGRecords_GetByParam">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/EEGRecords_GetByParam" message="tns:IDPService_EEGRecords_GetByParam_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/EEGRecords_GetByParamResponse" message="tns:IDPService_EEGRecords_GetByParam_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/EEGRecords_GetByParamServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_EEGRecords_GetByParam_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="EEGRecords_GetBySubmittedBy">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/EEGRecords_GetBySubmittedBy" message="tns:IDPService_EEGRecords_GetBySubmittedBy_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/EEGRecords_GetBySubmittedByResponse" message="tns:IDPService_EEGRecords_GetBySubmittedBy_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/EEGRecords_GetBySubmittedByServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_EEGRecords_GetBySubmittedBy_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="EEGRecords_GetById">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/EEGRecords_GetById" message="tns:IDPService_EEGRecords_GetById_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/EEGRecords_GetByIdResponse" message="tns:IDPService_EEGRecords_GetById_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/EEGRecords_GetByIdServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_EEGRecords_GetById_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Patients_Add">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/Patients_Add" message="tns:IDPService_Patients_Add_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/Patients_AddResponse" message="tns:IDPService_Patients_Add_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/Patients_AddServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_Patients_Add_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Patients_Update">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/Patients_Update" message="tns:IDPService_Patients_Update_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/Patients_UpdateResponse" message="tns:IDPService_Patients_Update_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/Patients_UpdateServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_Patients_Update_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Patients_Delete">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/Patients_Delete" message="tns:IDPService_Patients_Delete_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/Patients_DeleteResponse" message="tns:IDPService_Patients_Delete_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/Patients_DeleteServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_Patients_Delete_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Patients_GetAll">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/Patients_GetAll" message="tns:IDPService_Patients_GetAll_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/Patients_GetAllResponse" message="tns:IDPService_Patients_GetAll_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/Patients_GetAllServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_Patients_GetAll_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Patients_GetByParam">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/Patients_GetByParam" message="tns:IDPService_Patients_GetByParam_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/Patients_GetByParamResponse" message="tns:IDPService_Patients_GetByParam_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/Patients_GetByParamServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_Patients_GetByParam_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Patients_GetById">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/Patients_GetById" message="tns:IDPService_Patients_GetById_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/Patients_GetByIdResponse" message="tns:IDPService_Patients_GetById_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/Patients_GetByIdServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_Patients_GetById_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Users_Add">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/Users_Add" message="tns:IDPService_Users_Add_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/Users_AddResponse" message="tns:IDPService_Users_Add_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/Users_AddServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_Users_Add_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Users_Update">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/Users_Update" message="tns:IDPService_Users_Update_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/Users_UpdateResponse" message="tns:IDPService_Users_Update_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/Users_UpdateServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_Users_Update_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Users_Delete">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/Users_Delete" message="tns:IDPService_Users_Delete_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/Users_DeleteResponse" message="tns:IDPService_Users_Delete_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/Users_DeleteServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_Users_Delete_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Users_GetAll">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/Users_GetAll" message="tns:IDPService_Users_GetAll_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/Users_GetAllResponse" message="tns:IDPService_Users_GetAll_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/Users_GetAllServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_Users_GetAll_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Users_GetByParam">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/Users_GetByParam" message="tns:IDPService_Users_GetByParam_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/Users_GetByParamResponse" message="tns:IDPService_Users_GetByParam_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/Users_GetByParamServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_Users_GetByParam_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Users_GetById">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/Users_GetById" message="tns:IDPService_Users_GetById_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/Users_GetByIdResponse" message="tns:IDPService_Users_GetById_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/Users_GetByIdServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_Users_GetById_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Users_GetByName">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/Users_GetByName" message="tns:IDPService_Users_GetByName_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/Users_GetByNameResponse" message="tns:IDPService_Users_GetByName_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/Users_GetByNameServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_Users_GetByName_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Users_GetByEmail">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/Users_GetByEmail" message="tns:IDPService_Users_GetByEmail_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/Users_GetByEmailResponse" message="tns:IDPService_Users_GetByEmail_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/Users_GetByEmailServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_Users_GetByEmail_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UserRoles_GetAll">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/UserRoles_GetAll" message="tns:IDPService_UserRoles_GetAll_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/UserRoles_GetAllResponse" message="tns:IDPService_UserRoles_GetAll_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/UserRoles_GetAllServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_UserRoles_GetAll_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UserRoles_GetById">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/UserRoles_GetById" message="tns:IDPService_UserRoles_GetById_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/UserRoles_GetByIdResponse" message="tns:IDPService_UserRoles_GetById_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/UserRoles_GetByIdServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_UserRoles_GetById_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ModelMetrics_Update">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/ModelMetrics_Update" message="tns:IDPService_ModelMetrics_Update_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/ModelMetrics_UpdateResponse" message="tns:IDPService_ModelMetrics_Update_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/ModelMetrics_UpdateServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_ModelMetrics_Update_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ModelMetrics_GetAll">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/ModelMetrics_GetAll" message="tns:IDPService_ModelMetrics_GetAll_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/ModelMetrics_GetAllResponse" message="tns:IDPService_ModelMetrics_GetAll_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/ModelMetrics_GetAllServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_ModelMetrics_GetAll_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ModelMetrics_GetById">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/ModelMetrics_GetById" message="tns:IDPService_ModelMetrics_GetById_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/ModelMetrics_GetByIdResponse" message="tns:IDPService_ModelMetrics_GetById_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/ModelMetrics_GetByIdServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_ModelMetrics_GetById_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="IsValidEmail">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDPService/IsValidEmail" message="tns:IDPService_IsValidEmail_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDPService/IsValidEmailResponse" message="tns:IDPService_IsValidEmail_OutputMessage" />
+      <wsdl:fault wsaw:Action="http://tempuri.org/IDPService/IsValidEmailServiceFaultFault" name="ServiceFaultFault" message="tns:IDPService_IsValidEmail_ServiceFaultFault_FaultMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IDPService" type="tns:IDPService">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="EEGRecords_Add">
+      <soap:operation soapAction="http://tempuri.org/IDPService/EEGRecords_Add" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="EEGRecords_Update">
+      <soap:operation soapAction="http://tempuri.org/IDPService/EEGRecords_Update" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="EEGRecords_Delete">
+      <soap:operation soapAction="http://tempuri.org/IDPService/EEGRecords_Delete" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="EEGRecords_GetAll">
+      <soap:operation soapAction="http://tempuri.org/IDPService/EEGRecords_GetAll" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="EEGRecords_GetByParam">
+      <soap:operation soapAction="http://tempuri.org/IDPService/EEGRecords_GetByParam" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="EEGRecords_GetBySubmittedBy">
+      <soap:operation soapAction="http://tempuri.org/IDPService/EEGRecords_GetBySubmittedBy" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="EEGRecords_GetById">
+      <soap:operation soapAction="http://tempuri.org/IDPService/EEGRecords_GetById" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Patients_Add">
+      <soap:operation soapAction="http://tempuri.org/IDPService/Patients_Add" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Patients_Update">
+      <soap:operation soapAction="http://tempuri.org/IDPService/Patients_Update" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Patients_Delete">
+      <soap:operation soapAction="http://tempuri.org/IDPService/Patients_Delete" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Patients_GetAll">
+      <soap:operation soapAction="http://tempuri.org/IDPService/Patients_GetAll" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Patients_GetByParam">
+      <soap:operation soapAction="http://tempuri.org/IDPService/Patients_GetByParam" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Patients_GetById">
+      <soap:operation soapAction="http://tempuri.org/IDPService/Patients_GetById" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Users_Add">
+      <soap:operation soapAction="http://tempuri.org/IDPService/Users_Add" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Users_Update">
+      <soap:operation soapAction="http://tempuri.org/IDPService/Users_Update" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Users_Delete">
+      <soap:operation soapAction="http://tempuri.org/IDPService/Users_Delete" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Users_GetAll">
+      <soap:operation soapAction="http://tempuri.org/IDPService/Users_GetAll" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Users_GetByParam">
+      <soap:operation soapAction="http://tempuri.org/IDPService/Users_GetByParam" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Users_GetById">
+      <soap:operation soapAction="http://tempuri.org/IDPService/Users_GetById" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Users_GetByName">
+      <soap:operation soapAction="http://tempuri.org/IDPService/Users_GetByName" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Users_GetByEmail">
+      <soap:operation soapAction="http://tempuri.org/IDPService/Users_GetByEmail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="UserRoles_GetAll">
+      <soap:operation soapAction="http://tempuri.org/IDPService/UserRoles_GetAll" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="UserRoles_GetById">
+      <soap:operation soapAction="http://tempuri.org/IDPService/UserRoles_GetById" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="ModelMetrics_Update">
+      <soap:operation soapAction="http://tempuri.org/IDPService/ModelMetrics_Update" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="ModelMetrics_GetAll">
+      <soap:operation soapAction="http://tempuri.org/IDPService/ModelMetrics_GetAll" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="ModelMetrics_GetById">
+      <soap:operation soapAction="http://tempuri.org/IDPService/ModelMetrics_GetById" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="IsValidEmail">
+      <soap:operation soapAction="http://tempuri.org/IDPService/IsValidEmail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="ServiceFaultFault">
+        <soap:fault use="literal" name="ServiceFaultFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="DPService">
+    <wsdl:port name="BasicHttpBinding_IDPService" binding="tns:BasicHttpBinding_IDPService">
+      <soap:address location="http://localhost/DPWcfService/DPService.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>
